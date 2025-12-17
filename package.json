@@ -19,7 +19,7 @@
     "date-fns": "^4.1.0",
     "formik": "^2.4.8",
     "framer-motion": "^12.6.2",
-    "next": "15.2.1",
+    "next": "15.2.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-medium-image-zoom": "^5.2.14",
